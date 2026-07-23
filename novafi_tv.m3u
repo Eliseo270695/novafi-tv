@@ -23,3 +23,52 @@ https://d63fabad.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdX
 
 #EXTINF:-1 tvg-id="LasEstrellas.mx@SD" tvg-logo="https://i.imgur.com/g5ShxZ7.png" group-title="General",Las Estrellas (1080p)
 https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
+
+#EXTM3U
+
+#EXTINF:-1 group-title="-",CG ESPN
+http://38.137.192.250:8000/play/a00p
+#EXTINF:-1 group-title="-",Telenovelas
+http://181.78.12.119:16123/play/ch45/index.m3u8
+#EXTINF:-1,CANAL 5 MEXICO
+http://200.35.176.154:8000/play/a067/index.m3u8
+#EXTINF:-1 group-title="-",Distrito Comedia
+http://181.224.255.210:8001/play/a0r2/index.m3u8
+#EXTINF:-1 group-title="-",azteca uno
+http://181.78.50.191:7225/play/a09b
+#EXTINF:-1 group-title="-",telemundo
+http://181.78.50.191:7225/play/a0b0
+#EXTINF:-1 tvg-id="LASESTRELLAS" tvg-name="LAS ESTRELLAS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c0/Las_Estrellas_2017_Navidad.svg/revision/latest/scale-to-width-down/250?cb=20230202024114&path-prefix=es" group-title="TV ABIERTA", LAS ESTRELLAS 2.1 
+https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index_6.m3u8
+#EXTINF:-1,Animal Planet
+http://38.97.240.11:8000/play/a0nu/index.m3u8
+#EXTINF:-1,AXN
+http://38.97.240.11:8000/play/a0li/index.m3u8
+#EXTINF:-1,Cinemax
+http://38.97.240.11:8000/play/a0lg/index.m3u8
+#EXTINF:-1,Cinecanal
+http://38.97.240.11:8000/play/a0jy/index.m3u8
+#EXTINF:-1,Comedy Central HD
+http://38.97.240.11:8000/play/a0ay/index.m3u8
+#EXTINF:-1,Disney Channel
+http://38.97.240.11:8000/play/a03b/index.m3u8
+#EXTINF:-1,Disney Jr
+http://38.97.240.11:8000/play/a0i3/index.m3u8
+#EXTINF:-1,National Geographic
+http://38.97.240.11:8000/play/a0ns/index.m3u8
+#EXTINF:-1,Sony
+http://38.97.240.11:8000/play/a0lh/index.m3u8
+#EXTINF:-1,SPACE HD
+http://200.35.176.154:8000/play/a04h/index.m3u8
+#EXTINF:-1 group-title="-",&T.01 -  ESPN 2 HD
+http://38.137.192.250:8000/play/a0e9
+#EXTINF:-1 group-title="-",&T.02 - GOLDEN HD
+http://38.137.192.250:8000/play/a01n
+#EXTINF:-1 group-title="-",&T.03 -  Warner Channel
+http://38.137.192.250:8000/play/a01w
+#EXTINF:-1 group-title="-",&T.09 - TNT HD
+http://38.137.192.250:8000/play/a03x
+#EXTINF:-1,AZTECA 7
+http://200.35.176.154:8000/play/a064/index.m3u8
+#EXTINF:-1,FX HD
+http://200.35.176.154:8000/play/a0qz/index.m3u8
